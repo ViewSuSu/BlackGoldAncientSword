@@ -11,6 +11,14 @@
 
 > This project was inspired by [Zzaphkiel/Seraphine](https://github.com/Zzaphkiel/Seraphine). Thanks to the pioneers for their contributions.
 
+## Project Status
+
+The project is still maintained, and new versions are published through this repository's [Releases](https://github.com/ViewSuSu/BlackGoldAncientSword/releases). Download the installer there to get the latest features.
+
+Source code for newer versions is no longer public. The code in this repository does not match the current release and is kept for reference only.
+
+If you run into problems installing or using the app, ask in the feedback QQ group below.
+
 ---
 
 ## Download 📥
@@ -152,7 +160,7 @@ BlackGoldAncientSword is not endorsed by 24 Entertainment or NetEase and does no
 
 ## Legal Shield 🛡️
 
-This program is open-sourced at [ViewSuSu/BlackGoldAncientSword](https://github.com/ViewSuSu/BlackGoldAncientSword) with binaries distributed via GitHub Releases and official QQ groups. This section aims to help users fully understand the program and its potential risks, enabling informed decisions before and during use.
+Earlier versions of this program are open-sourced at [ViewSuSu/BlackGoldAncientSword](https://github.com/ViewSuSu/BlackGoldAncientSword); binaries are distributed via GitHub Releases and official QQ groups. This section aims to help users fully understand the program and its potential risks, enabling informed decisions before and during use.
 
 The purpose of this program is to provide out-of-game auxiliary features (stats querying, teammate recognition, etc.) that enhance the player experience. We do not encourage or support any behavior that violates 24 Entertainment or NetEase policies or that may lead to an unfair gaming environment.
 
@@ -608,4 +616,4 @@ Release flow highlights:
 
 ## License
 
-MIT License. Author: **小窗同学** (XiaoChuang).
+Source code in this repository is released under the [MIT License](LICENSE); code for the latest versions is no longer public. Author: **小窗同学** (XiaoChuang).

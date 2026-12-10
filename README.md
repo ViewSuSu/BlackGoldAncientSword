@@ -11,6 +11,14 @@
 
 > 该项目受到 [Zzaphkiel/Seraphine](https://github.com/Zzaphkiel/Seraphine) 的鼓舞，感谢先驱者们做出的贡献。
 
+## 项目现状
+
+项目仍在维护，新版本继续通过本仓库的 [Releases](https://github.com/ViewSuSu/BlackGoldAncientSword/releases) 发布。到 Releases 下载安装包，就能用上最新功能。
+
+新版本的源代码已不再公开。仓库里的代码与当前发布版本对不上，只作参考。
+
+安装或使用中遇到问题，可以到下方的反馈 QQ 群反馈。
+
 ---
 
 ## 下载 📥
@@ -154,7 +162,7 @@ BlackGoldAncientSword（黑金古刀）未经 24 Entertainment 或网易认可�
 
 ## 套盾环节 🛡️
 
-本程序为在 GitHub 仓库 [ViewSuSu/BlackGoldAncientSword](https://github.com/ViewSuSu/BlackGoldAncientSword) 开源的代码，以及在 Release 或官方 QQ 群组中上传的二进制文件。本环节旨在让用户更加全面详尽地了解本程序以及可能的风险，以便用户在使用本程序前及过程中做出充分的风险评估和明智的决策。
+本程序在 GitHub 仓库 [ViewSuSu/BlackGoldAncientSword](https://github.com/ViewSuSu/BlackGoldAncientSword) 提供早期版本的开源代码，并通过 Release 与官方 QQ 群组发布二进制文件。本环节旨在让用户更加全面详尽地了解本程序以及可能的风险，以便用户在使用本程序前及过程中做出充分的风险评估和明智的决策。
 
 本程序的目的是通过为游戏玩家提供游戏外辅助功能（战绩查询、队伍信息识别等），从而给玩家提供更好的游戏体验。我们不鼓励不支持任何违反 24 Entertainment 及网易规定或任何可能导致游戏环境不公平的行为。
 
@@ -610,4 +618,4 @@ dotnet test src/BlackGoldAncientSword.Tests/BlackGoldAncientSword.Tests.csproj
 
 ### 许可证
 
-本项目基于 [MIT License](LICENSE) 开源。作者：**小窗同学**。
+仓库内的源码基于 [MIT License](LICENSE) 开源，最新版本的代码不再公开。作者：**小窗同学**。
